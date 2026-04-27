@@ -1,0 +1,68 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --body-color: rgb(247, 209, 247);
+  --texto_color: rgb(63, 63, 156);
+  --button: rgb(241, 204, 204);
+}
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Open Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--body-color);
+  color: var(--texto_color);
+  overflow-x: hidden;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: var(--body-color);
+}
+.content {
+  position: relative;
+  margin-top: 60px;
+}
+.sidebar {
+  position: absolute;
+  top: 180px;
+  right: 5px;
+}
+.features {
+  position: relative;
+  text-align: center;
+  margin-top: 260px;
+  margin-bottom: 80px;
+}
+footer {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+}
+button {
+  background-color: var(--button);
+  color: var(--texto_color);
+  border: 1px solid var(--texto_color);
+  border-radius: 5px;
+}
